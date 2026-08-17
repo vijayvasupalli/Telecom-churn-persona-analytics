@@ -2,10 +2,13 @@
 
 An end-to-end Machine Learning project to predict telecom subscriber churn and segment customers into behavioral personas using the IBM Telco Customer Churn dataset (7,043 customer accounts).
 
+🚀 **Live Interactive Web Dashboard**: [https://telecom-churn-persona-analytics-qwrjnhd32t3jvyvbs9agp6.streamlit.app/](https://telecom-churn-persona-analytics-qwrjnhd32t3jvyvbs9agp6.streamlit.app/)
+
 ---
 
 ## 🎯 Key Highlights
 
+- **Live Deployed App**: Hosted on Streamlit Cloud with real-time churn prediction form, risk scoring, and interactive charts.
 - **Supervised Model**: Trained a `DecisionTreeClassifier` with `max_depth=5` and class balancing to prevent overfitting.
 - **High Recall Score**: Achieved **80.8% Recall** on unseen test data, successfully catching 8 out of 10 actual churners.
 - **Unsupervised Personas**: Segmented customer accounts into 3 distinct personas via **K-Means Clustering** (justified by Elbow Method & Silhouette Scores).
@@ -56,28 +59,32 @@ telecom-churn-project/
 
 ---
 
-## 🚀 How to Run Locally
+## 🌐 Live Application & Local Setup
 
-### 1. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
+### Live App Link
+👉 Try the live interactive dashboard: [https://telecom-churn-persona-analytics-qwrjnhd32t3jvyvbs9agp6.streamlit.app/](https://telecom-churn-persona-analytics-qwrjnhd32t3jvyvbs9agp6.streamlit.app/)
 
-### 2. Train the Model & Generate Artifacts
-```bash
-python src/model_training.py
-```
+### Local Execution Setup
+1. **Install Dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-### 3. Run K-Means Clustering Analysis
-```bash
-python src/clustering.py
-```
+2. **Train Model & Generate Artifacts**:
+   ```bash
+   python src/model_training.py
+   ```
 
-### 4. Launch Streamlit Web App
-```bash
-streamlit run app.py
-```
-Open browser at: `http://localhost:8501`
+3. **Run K-Means Clustering Analysis**:
+   ```bash
+   python src/clustering.py
+   ```
+
+4. **Launch Streamlit Web App Locally**:
+   ```bash
+   streamlit run app.py
+   ```
+   Open browser at: `http://localhost:8501`
 
 ---
 
