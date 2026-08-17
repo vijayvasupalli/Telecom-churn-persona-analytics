@@ -13,6 +13,9 @@ An end-to-end Machine Learning project to predict telecom subscriber churn and s
 
 ---
 
+🚀 **Live Interactive Web App**: [telecom-churn-persona-analytics.streamlit.app](https://telecom-churn-persona-analytics-qwrjnhd32t3jvyvbs9agp6.streamlit.app/)
+
+
 ## 📁 Repository Structure
 
 ```
